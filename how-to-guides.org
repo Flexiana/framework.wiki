@@ -1,5 +1,7 @@
 * How To Guides
 
+This can be a collection of pages, each one based on one of the example projects:
+
 *** [[access-control][How to implement access control in a Xiana project]]
 *** [[takeover-the-world][How to take over the world using Xiana]]
 *** etc ...
