@@ -1,3 +1,5 @@
 * Tutorials
 
 TODO: This should be a set of pages devoted to learning about xiana, with getting started the first of the list.
+
+** [[getting-started][Getting Started]]
