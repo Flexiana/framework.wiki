@@ -1,0 +1,6 @@
+* Welcome to the framework wiki
+
+** [[discussion][Discussion]]
+** [[tutorial][Tutorial]]
+** [[how-to][How-To Guides]]
+** [[http://flexiana.github.io/framework][Reference]]
