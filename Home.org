@@ -1,5 +1,7 @@
 * Welcome to the framework wiki
 
+This is a collection point for the 4 areas of documentation needed. I would expect the Discussion page to end up being the first thing that people see when they find the repo/homepage. There will be clear links there to the other 3 areas, either as mentions in the first paragraph or in a sidebar.
+
 ** [[discussion][Discussion]]
 ** [[tutorial][Tutorial]]
 ** [[how-to-guides][How To Guides]]
