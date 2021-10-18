@@ -1,5 +1,5 @@
 * How To Guides
 
-[[access-control][How to implement access control in a Xiana project]]
-[[takeover-the-world][How to take over the world using Xiana]]
-etc
+*** [[access-control][How to implement access control in a Xiana project]]
+*** [[takeover-the-world][How to take over the world using Xiana]]
+*** etc ...
