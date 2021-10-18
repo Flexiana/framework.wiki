@@ -2,5 +2,5 @@
 
 ** [[discussion][Discussion]]
 ** [[tutorial][Tutorial]]
-** [[how-to][How-To Guides]]
+** [[how-to-guides][How To Guides]]
 ** [[http://flexiana.github.io/framework][Reference]]
