@@ -1,3 +1,3 @@
 * Getting Started
 
-TODO For now this page will be the getting started guide. In the future it can become a set of pages devoted to learning about xiana, with getting started the first of the list.
+TODO: For now this page will be the getting started guide. In the future it can become a set of pages devoted to learning about xiana, with getting started the first of the list.
