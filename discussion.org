@@ -1,3 +1,7 @@
 * The Xiana Framework
 
 TODO add details What is xiana? Why did we create it? etc.
+
+Start with the elevator pitch and a pretty picture.
+
+Followed by the philosophy and some technical details.
