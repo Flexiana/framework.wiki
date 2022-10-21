@@ -7,6 +7,6 @@ This is a collection point for the 4 areas of documentation needed. I would expe
 ** [[how-to-guides][How To Guides]]
 ** [[http://flexiana.github.io/framework][Reference]]
 
-## Core Team
+** Core Team
 
 ** [[meetings][Meetings]]
