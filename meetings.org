@@ -1,3 +1,5 @@
 ** Meeting History
 
 ** [[weekly-21102022][21/10/22 - Weekly Meeting Notes]]
+
+** [[weekly-28102022][28/10/22 - Weekly Meeting Notes]]
