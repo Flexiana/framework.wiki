@@ -9,4 +9,4 @@ This is a collection point for the 4 areas of documentation needed. I would expe
 
 ** Core Team
 
-** [[meetings][Meetings]]
+** [[https://github.com/Flexiana/framework/wiki/meetings][Meetings]]
