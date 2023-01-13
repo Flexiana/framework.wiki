@@ -1,6 +1,6 @@
 ** Meeting History
 
-** [[weekly-06/01/2023][06/01/23 - Weekly Meeting Notes]]
+** [[weekly 06 01 2023][06/01/23 - Weekly Meeting Notes]]
 
 ** [[weekly-04112022][04/11/22 - Weekly Meeting Notes]]
 
